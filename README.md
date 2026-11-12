@@ -1,0 +1,39 @@
+## Installation
+```bash
+uv init --bare
+uv venv
+git init
+uv add pytest
+uv add pytest-playwrigh
+uv run playwright install
+uv run playwright install-deps
+```
+
+## Test Execution
+To execute tests in headless mode (without starting a browser):
+```bash
+uv run pytest -s -v
+```
+
+To execute tests with started browser:
+```bash
+uv run pytest -s -v --headed
+```
+
+
+## Demo web sites for testing
+To practice various UI components and complete business processes:\
+https://qaplayground.com
+
+To practive how to locate elements, input, click, assertion operations:\
+https://demo.playwright.dev/todomvc/
+
+To practice complete end-to-end testing processes, Page Object Model (POM), and login state management:\
+https://www.saucedemo.com/
+
+To practice how to locate elements:\
+https://nearform.github.io/testing-playground/
+
+To practice various UI elements and pop-ups:\
+https://demoqa.com
+
