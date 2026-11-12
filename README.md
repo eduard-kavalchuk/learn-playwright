@@ -25,6 +25,9 @@ uv run pytest -s -v --headed
 To practice various UI components and complete business processes:\
 https://qaplayground.com
 
+Demo website used by [Playwright with Python & Pytest](https://www.youtube.com/watch?v=MXFAHvcqh7I&list=PLUDwpEzHYYLtFprdVOrMLBJcqCJ-gRDYa&index=16) course:\
+https://demo.nopcommerce.com/
+
 To practive how to locate elements, input, click, assertion operations:\
 https://demo.playwright.dev/todomvc/
 
