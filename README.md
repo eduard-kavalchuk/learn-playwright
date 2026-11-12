@@ -40,3 +40,9 @@ https://nearform.github.io/testing-playground/
 To practice various UI elements and pop-ups:\
 https://demoqa.com
 
+
+## Misc
+Here is an example of how to execute `test_verify_locators` test from `tests/test_demo.py` file:
+```bash
+uv run pytest -v -s tests/test_demo.py::test_verify_locators
+```
