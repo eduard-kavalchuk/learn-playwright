@@ -28,8 +28,10 @@ https://qaplayground.com
 Demo website used by [Playwright with Python & Pytest](https://www.youtube.com/watch?v=MXFAHvcqh7I&list=PLUDwpEzHYYLtFprdVOrMLBJcqCJ-gRDYa&index=16) course:\
 https://demo.nopcommerce.com/
 
-One more demo E-commerce web site:\
+Some more demo E-commerce web sites:\
 https://demowebshop.tricentis.com/
+https://testpages.eviltester.com/
+https://testpages.eviltester.com/pages/basics/basic-web-page/
 
 To practive how to locate elements, input, click, assertion operations:\
 https://demo.playwright.dev/todomvc/
