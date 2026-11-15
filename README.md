@@ -32,6 +32,7 @@ Some more demo E-commerce web sites:\
 https://demowebshop.tricentis.com/
 https://testpages.eviltester.com/
 https://testpages.eviltester.com/pages/basics/basic-web-page/
+https://testautomationpractice.blogspot.com/
 
 To practive how to locate elements, input, click, assertion operations:\
 https://demo.playwright.dev/todomvc/
@@ -50,4 +51,10 @@ https://demoqa.com
 Here is an example of how to execute `test_verify_locators` test from `tests/test_demo.py` file:
 ```bash
 uv run pytest -v -s tests/test_demo.py::test_verify_locators
+```
+
+## Test Generation
+Run the following command to launch Chrome and then perform actions to be recorded:
+```bash
+uv run playwright codegen https://url-to-open
 ```
