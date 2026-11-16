@@ -58,3 +58,13 @@ Run the following command to launch Chrome and then perform actions to be record
 ```bash
 uv run playwright codegen https://url-to-open
 ```
+
+## To display browser when running tests use `--headed` option:
+```bash
+uv run pytest -s -v tests/test_qa.py --headed
+```
+
+## To insert timeouts during execution:
+```python
+page.wait_for_timeout(5000)
+```
