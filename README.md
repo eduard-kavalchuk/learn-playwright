@@ -68,3 +68,14 @@ uv run pytest -s -v tests/test_qa.py --headed
 ```python
 page.wait_for_timeout(5000)
 ```
+
+
+## Notes
+Playwright computes the accessible name using the Accessible Name Computation algorithm, which considers, in priority order:
+1. aria-labelledby → text of the referenced element(s). Highest priority.
+2. aria-label → the attribute's string value.
+3. Native host language — for a `<button>`, this is its text content.
+4. title attribute — weak fallback.
+5. placeholder (for inputs) — last resort.
+
+
